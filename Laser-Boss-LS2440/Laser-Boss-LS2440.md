@@ -6,10 +6,21 @@ The Boss laser model LS2440 is a high-powered CO2 laser used for prototyping and
 
 The Boss laser is classified as a Class 4 laser, which poses serious eye and skin hazards. Laser safety goggles are typically required, they are not needed when the laser hood is properly down. Users must follow strict safety protocols including proper ventilation and equipment setup. The machine has built-in safety features such as an illuminated LCD panel for control and an inline beam combiner for improved accuracy. Emergency procedures include immediate shutdown and contacting a mentor if any malfunction occurs. Training on safe operation is required before using the machine.
 
-### 3. Hello World Section
+### 3. Basic Instructions
 
 The most basic operation with the Boss laser is to perform a simple test cut on scrap material to familiarize yourself with the machine's operation. 
-Place material in laser
+- Place material in laser
+- open light burn on the laser laptop
+- connect USB cable from laser to the laptop
+- file open - (need file here)
+- _Material Library_ tab
+-- select material
+-- assign
+- _laser_ tab
+- frame
+- Start
+
+
 First, ensure the laser hood is properly closed and the machine is powered on. Select a low power setting and make a small test cut on a piece of scrap material. The expected outcome is a clean cut line without burning or charring the material. Before beginning, verify that the machine is properly calibrated and that all safety protocols are followed.
 
 ### 4. Proper Use and Care
@@ -77,3 +88,10 @@ In case of emergency:
 - Ensure all users are clear of the machine
 - Contact a mentor for assistance
 - Document the incident for future reference
+
+### Materials Library ###
+Recommended _Materials Library_ selections
+- for 1/8" MDF 
+-- Cut select Hardie Board - 1/8 in - double cut clean
+- Acrylic 1/4
+-- Cut select Acrylic - 1/4 in - 2 passes 
