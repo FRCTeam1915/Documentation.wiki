@@ -42,7 +42,7 @@ The machine requires daily cleaning of the cutting bed and weekly maintenance of
 
 # 5. Common Troubleshooting
 
-Common issues users encounter with the Boss laser include:
+## Common issues users encounter with the Boss laser include:
 - Inaccurate cuts due to improper Z-height adjustment
 - Burn marks or charring on cut materials
 - Error messages on the control panel
@@ -50,14 +50,13 @@ Common issues users encounter with the Boss laser include:
 - Uneven cutting edges
 - If flames are coming off the workpiece, make sure the air assist is open all the way
 
-For Z-height adjustment problems:
+## For Z-height adjustment problems:
 - The autofocus feature can be problematic on softer materials (cardboard) and the z height gauge should be used instead
 - Always use the control panel method for precise Z-height adjustment
 - If the Z height only goes down, check for a red light behind the nozzle, tap or move the nozzle until the light disappears, then readjust the Z-height using the control panel
-- Use the Z/U buttons to make precise adjustments
 - Use the ORIGIN button to reset the laser head position if needed
 
-For other common problems:
+## For other common problems:
 - Check that the material is properly secured on the cutting bed
 - Verify that the laser power and speed settings are appropriate for the material
 - Ensure the laser lens is clean and free of debris
@@ -66,19 +65,27 @@ For other common problems:
 # Control Panel Operation
 
 The Boss laser control panel has specific buttons for operation:
-- Z/U buttons to move the laser head up or down
-- Arrow buttons to navigate through menus and adjust settings
+- Z/U button to enter the control panel menu
+- Up/Down Arrow buttons to navigate through menus
+- Left/Right Arrows change settings for selected menu item
 - Press ESC to exit current menu or cancel operation
 - Press ENTER to select options or confirm settings
 - Press START/PAUSE to begin or halt the cutting process
-- Press ORIGIN to return the laser head to its home position
+- Press ORIGIN set the origin for the next operation
 - Press FRAME to adjust the cutting frame boundaries
 
 # Z-Height Adjustment
-Z-Height can be adjusted in two ways, manually or with the Auto Focus. The Auto Focus can have issues with lighter materials, you will want to use the manual approach for them.
+Z-Height can be adjusted in two ways, manually or with the Auto Focus. The Auto Focus can have issues with lighter materials, or if you have the honeycomb support installed, you will want to use the manual approach in those situations.
+Before starting any of the focus operations, make sure the material is placed on the bed and the nozzle is positioned over the material
 ## Auto Focus
-- 
+- from the control panel menu
+-- select _Auto Focus_, using the up/down arrows and the enter button
+- press Esc if you need to stop the operation
 ## Manual Focus
+- from the control panel menu
+-- select the _Z move_, using the up/down arrows from the control panel. 
+-- use the left/right arrows to move the bed up and down
+-- Adjust the height until the height gauge is at the proper height
 
 # Maintenance Schedule
 
