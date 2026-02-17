@@ -1,12 +1,12 @@
-### 1. Machine Overview
+# 1. Machine Overview
 
 The Boss laser model LS2440 is a high-powered CO2 laser used for prototyping and building robot components in the FIRST Robotics program. It is primarily used for cutting materials such as cardboard, wood (HDF, plywood) and acrylic (plexiglass). The machine supports cutting of organic and non-metal materials. It features a 150W laser power and a cutting area of 39.75" x 23.6". The laser head includes auto-focus and air-assist capabilities, and it has a motorized Z-table with a working height of 7 inches.
 
-### 2. Safety Information
+# 2. Safety Information
 
 The Boss laser is classified as a Class 4 laser, which poses serious eye and skin hazards. Laser safety goggles are typically required, they are not needed when the laser hood is properly down. Users must follow strict safety protocols including proper ventilation and equipment setup. The machine has built-in safety features such as an illuminated LCD panel for control and an inline beam combiner for improved accuracy. Emergency procedures include immediate shutdown and contacting a mentor if any malfunction occurs. Training on safe operation is required before using the machine.
 
-### 3. Basic Instructions
+# 3. Basic Instructions
 
 The most basic operation with the Boss laser is to perform a simple test cut on scrap material to familiarize yourself with the machine's operation. 
 - Place material in laser
@@ -18,14 +18,15 @@ The most basic operation with the Boss laser is to perform a simple test cut on 
 -- assign
 - _laser_ tab
 - frame
-- Cooler
+- Check to make sure the laser [Cooler](#water-cooler) is on. The laser will not run if this is off.
 - Check to make sure the [Exhaust Fan](#exhaust-power) is on
+
 - Start
 
 
 First, ensure the laser hood is properly closed and the machine is powered on. Select a low power setting and make a small test cut on a piece of scrap material. The expected outcome is a clean cut line without burning or charring the material. Before beginning, verify that the machine is properly calibrated and that all safety protocols are followed.
 
-### 4. Proper Use and Care
+# 4. Proper Use and Care
 
 To properly operate the Boss laser, follow these step-by-step procedures:
 1. Ensure the laser hood is properly closed and the machine is powered on
@@ -40,7 +41,7 @@ To properly operate the Boss laser, follow these step-by-step procedures:
 
 The machine requires daily cleaning of the cutting bed and weekly maintenance of the laser optics. The recommended maintenance schedule includes monthly calibration checks and quarterly deep cleaning procedures.
 
-### 5. Common Troubleshooting
+# 5. Common Troubleshooting
 
 Common issues users encounter with the Boss laser include:
 - Inaccurate cuts due to improper Z-height adjustment
@@ -63,7 +64,7 @@ For other common problems:
 - Ensure the laser lens is clean and free of debris
 - If issues persist, contact a mentor for assistance
 
-### Control Panel Operation
+# Control Panel Operation
 
 The Boss laser control panel has specific buttons for operation:
 - Z/U buttons to move the laser head up or down
@@ -74,7 +75,7 @@ The Boss laser control panel has specific buttons for operation:
 - Press ORIGIN to return the laser head to its home position
 - Press FRAME to adjust the cutting frame boundaries
 
-### Maintenance Schedule
+# Maintenance Schedule
 
 Regular maintenance procedures include:
 - Daily cleaning of the cutting bed
@@ -83,7 +84,7 @@ Regular maintenance procedures include:
 - Quarterly deep cleaning procedures
 - Annual comprehensive maintenance by qualified personnel
 
-### Emergency Procedures
+# Emergency Procedures
 
 In case of emergency:
 - Immediately shut down the machine
@@ -91,26 +92,26 @@ In case of emergency:
 - Contact a mentor for assistance
 - Document the incident for future reference
 
-### Materials Library
+# Materials Library
 Recommended _Materials Library_ selections
 - for 1/8" MDF 
 -- Cut select Hardie Board - 1/8 in - double cut clean
 - Acrylic 1/4
 -- Cut select Acrylic - 1/4 in - 2 passes 
 
-### Images
-#### Laser Controls
+# Images
+## Laser Controls
 ![3slUWU7fSr](https://github.com/user-attachments/assets/0af5ee82-fe11-47e3-9c8f-b7cfaedbf15b)
 
-#### Control Panel
+## Control Panel
 
 
-#### Z Probe Sensor Light
+## Z Probe Sensor Light
 ![PXL_20260216_170344889 MACRO_FOCUS MP](https://github.com/user-attachments/assets/06785273-5f12-4f17-9a66-cb0b5e7ed31c)
 
-#### Water Cooler
+## Water Cooler
 ![PXL_20260216_170125203](https://github.com/user-attachments/assets/c1b6f778-26af-4eae-a7b3-73de1150b5ac)
 
-#### Exhaust Power
+## Exhaust Power
 ![PXL_20260216_170134608](https://github.com/user-attachments/assets/59c5c77d-4ad0-4b12-80a3-06dad1dadc92)
 
