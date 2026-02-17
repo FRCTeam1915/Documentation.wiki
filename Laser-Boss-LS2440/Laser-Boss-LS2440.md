@@ -11,7 +11,7 @@ The Boss laser is classified as a Class 4 laser, which poses serious eye and ski
 The most basic operation with the Boss laser is to perform a simple test cut on scrap material to familiarize yourself with the machine's operation. 
 - Load the material to be cut onto the cutting bed
 - Ensure the laser hood is properly closed and the machine is powered on
-- Adjust the Z-height using the control panel for optimal cutting depth
+- [Adjust the Z-height](#z-height-adjustment) using the control panel for optimal cutting depth
 - Open LightBurn on the laser laptop
 - Connect USB cable from laser to the laptop
 - file open - (need file here)
