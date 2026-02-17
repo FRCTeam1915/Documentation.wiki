@@ -9,9 +9,11 @@ The Boss laser is classified as a Class 4 laser, which poses serious eye and ski
 # 3. Basic Instructions
 
 The most basic operation with the Boss laser is to perform a simple test cut on scrap material to familiarize yourself with the machine's operation. 
-- Place material in laser
-- open light burn on the laser laptop
-- connect USB cable from laser to the laptop
+- Load the material to be cut onto the cutting bed
+- Ensure the laser hood is properly closed and the machine is powered on
+- Adjust the Z-height using the control panel for optimal cutting depth
+- Open LightBurn on the laser laptop
+- Connect USB cable from laser to the laptop
 - file open - (need file here)
 - _Material Library_ tab
 -- select material
@@ -29,9 +31,6 @@ First, ensure the laser hood is properly closed and the machine is powered on. S
 # 4. Proper Use and Care
 
 To properly operate the Boss laser, follow these step-by-step procedures:
-1. Ensure the laser hood is properly closed and the machine is powered on
-2. Load the material to be cut onto the cutting bed
-3. Adjust the Z-height using the control panel for optimal cutting depth
 4. Set appropriate power and speed settings in the software
 5. Position the laser head over the material
 6. Begin the cutting process through the software interface
@@ -74,6 +73,12 @@ The Boss laser control panel has specific buttons for operation:
 - Press START/PAUSE to begin or halt the cutting process
 - Press ORIGIN to return the laser head to its home position
 - Press FRAME to adjust the cutting frame boundaries
+
+# Z-Height Adjustment
+Z-Height can be adjusted in two ways, manually or with the Auto Focus. The Auto Focus can have issues with lighter materials, you will want to use the manual approach for them.
+## Auto Focus
+- 
+## Manual Focus
 
 # Maintenance Schedule
 
