@@ -18,6 +18,8 @@ The most basic operation with the Boss laser is to perform a simple test cut on 
 -- assign
 - _laser_ tab
 - frame
+- Cooler
+- Check to make sure the Exhaust Fan is on
 - Start
 
 
