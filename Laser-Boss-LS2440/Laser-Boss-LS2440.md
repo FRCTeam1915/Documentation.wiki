@@ -89,9 +89,26 @@ In case of emergency:
 - Contact a mentor for assistance
 - Document the incident for future reference
 
-### Materials Library ###
+### Materials Library
 Recommended _Materials Library_ selections
 - for 1/8" MDF 
 -- Cut select Hardie Board - 1/8 in - double cut clean
 - Acrylic 1/4
 -- Cut select Acrylic - 1/4 in - 2 passes 
+
+### Images
+#### Laser Controls
+![3slUWU7fSr](https://github.com/user-attachments/assets/0af5ee82-fe11-47e3-9c8f-b7cfaedbf15b)
+
+#### Control Panel
+
+
+#### Z Probe Sensor Light
+![PXL_20260216_170344889 MACRO_FOCUS MP](https://github.com/user-attachments/assets/06785273-5f12-4f17-9a66-cb0b5e7ed31c)
+
+#### Water Cooler
+![PXL_20260216_170125203](https://github.com/user-attachments/assets/c1b6f778-26af-4eae-a7b3-73de1150b5ac)
+
+#### Exhaust Power
+![PXL_20260216_170134608](https://github.com/user-attachments/assets/59c5c77d-4ad0-4b12-80a3-06dad1dadc92)
+
