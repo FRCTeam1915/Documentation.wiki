@@ -71,7 +71,9 @@ In case of emergency:
 - Document the incident for future reference
 
 # Materials Library
-Recommended _Materials Library_ selections
+LightBurn supports multiple materials library files, make sure the proper library file is selected for the Boss Laser. The current Library file used is named "LightBurn Libraries Updates jan92024"
+
+Recommended _Materials Library_ selections for commonly found lab materials
 - for 1/8" MDF 
 -- Cut select Hardie Board - 1/8 in - double cut clean
 - Acrylic 1/4
