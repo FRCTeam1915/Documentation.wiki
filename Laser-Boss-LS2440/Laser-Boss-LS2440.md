@@ -24,7 +24,7 @@ The most basic operation with the Boss laser is to perform a simple test cut on 
 - Check to make sure the laser [Cooler](#water-cooler) is on. The laser will not run if this is off.
 - Check to make sure the [Exhaust Fan](#exhaust-power) is on
 - Click Start to start the operation
-- If at any time you have an major issue, use the Emergency stop to stop the laser and all of the motors
+- If at any time you have an major issue, use the [Emergency Stop](#Contol Panel) to stop the laser and all of the motors
 
 # Control Panel Operation
 
