@@ -53,3 +53,16 @@ Before firing the laser, verify your positioning logic in the **Laser** tab:
    * **Absolute Coords:** Matches the software grid exactly to the laser bed.
 2. **Job Origin:** Set the radio button (usually bottom-left) to tell the laser where to begin calculating the path.
 3. **Frame:** **Always run a frame.** Click the "Square" or "Circle" frame button to watch the laser head trace the path. Ensure it does not hit any material weights or the edges of the bed.
+
+---
+
+## Software Troubleshooting
+
+```mermaid
+graph TD
+    A[LightBurn Issue] --> B{Laser Not Found?}
+    B -- Yes --> C[Check USB & Check if correct Device Profile is selected]
+    B -- No --> D{Cut Not Deep Enough?}
+    D -- Yes --> E[Verify Power/Speed & Check if 'Output' is toggled ON]
+    D -- No --> F{Design is Mirror Image?}
+    F -- Yes --> G[Check Device Settings - Origin Corner / Front-Left vs Rear-Left]
