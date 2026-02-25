@@ -83,7 +83,7 @@ Z-Height must be set for every different material thickness.
 *Required for light materials (cardboard) or when using the honeycomb bed.*
 - From the control panel menu, select **Z Move**.
 - Use the **Left/Right arrows** to move the bed up and down.
-- Adjust until the physical **height gauge** sits at the
+- Adjust until the physical **height gauge** sits at the material and the top ledge of the laser nozzle
 
 ---
 
