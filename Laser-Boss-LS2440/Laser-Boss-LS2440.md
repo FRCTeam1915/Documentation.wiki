@@ -1,106 +1,93 @@
-# Machine Overview
+# Boss Laser LS2440 Operating Guide
 
-The Boss laser model LS2440 is a high-powered CO2 laser used for prototyping and building robot components in the FIRST Robotics program. It is primarily used for cutting materials such as cardboard, wood (HDF, plywood) and acrylic (plexiglass). The machine supports cutting of organic and non-metal materials. It features a 150W laser power and a cutting area of 39.75" x 23.6". The laser head includes auto-focus and air-assist capabilities, and it has a motorized Z-table with a working height of 7 inches.
+The **Boss LS2440** is a 150W CO2 laser used for prototyping and building robot components. It is primarily used for cutting organic and non-metal materials like cardboard, HDF, plywood, and acrylic.
 
-# Safety Information
+## ⚠️ Safety Information
+* **Class 4 Laser:** This machine poses serious eye and skin hazards. 
+* **Eye Protection:** Laser safety goggles are **mandatory** if the hood is open while the laser is powered. They are not required when the laser hood is properly closed.
+* **Emergency Stop:** If a malfunction occurs, press the **[Emergency Stop](#laser-controls)** immediately to kill power to the laser and motors, then contact a mentor.
+* **Fire Safety:** If flames appear on the workpiece, ensure the **Air Assist** is open all the way. Never leave the laser unattended while it is firing.
 
-The Boss laser is classified as a Class 4 laser, which poses serious eye and skin hazards. Laser safety goggles are typically required, they are not needed when the laser hood is properly down. Users must follow strict safety protocols including proper ventilation and equipment setup. The machine has built-in safety features such as an illuminated LCD panel for control and an inline beam combiner for improved accuracy. Emergency procedures include immediate shutdown and contacting a mentor if any malfunction occurs. Training on safe operation is required before using the machine.
+---
 
-# Basic Instructions
+## ✅ Daily Safety Checklist
+*Before firing the laser, verify the following:*
+- [ ] **Ventilation:** Exhaust fan is powered ON and venting outside.
+- [ ] **Cooling:** Water cooler is ON and showing no error codes.
+- [ ] **Fire Safety:** A fire extinguisher is nearby and the air assist is active.
+- [ ] **Clearance:** The laser path is clear of tools, scrap, or hands.
+- [ ] **Hood:** The protective cover is fully closed before clicking "Start."
 
-The most basic operation with the Boss laser is to perform a simple test cut on scrap material to familiarize yourself with the machine's operation. 
-- Load the material to be cut onto the cutting bed
-- Make sure the laser is powered on
-- [Adjust the Z-height](#z-height-adjustment) using the control panel for optimal cutting depth
-- Ensure the laser hood is properly closed
-- Open LightBurn on the laser laptop
-- Connect USB cable from laser to the laptop
-- file open - (need file here)
-- _Material Library_ tab 
--- select material you will be cutting or engraving
--- Click the Assign button
-- Go to the _laser_ tab
--- Click the Frame button to make sure the laser stays on the material
-- Check to make sure the laser [Cooler](#water-cooler) is on. The laser will not run if this is off.
-- Check to make sure the [Exhaust Fan](#exhaust-power) is on
-- Click Start to start the operation
-- If at any time you have an major issue, use the [Emergency Stop](#laser-controls) to stop the laser and all of the motors
+---
 
-# Control Panel Operation
+## 🚀 Startup & Operation Procedures
 
-The Boss laser control panel has specific buttons for operation:
-- Z/U button to enter the control panel menu
-- Up/Down Arrow buttons to navigate through menus
-- Left/Right Arrows change settings for selected menu item
-- Press ESC to exit current menu or cancel operation
-- Press ENTER to select options or confirm settings
-- Press START/PAUSE to begin or halt the cutting process
-- Press ORIGIN set the origin for the next operation
-- Press FRAME to adjust the cutting frame boundaries
+### 1. Power Up
+- [ ] Load your material onto the cutting bed.
+- [ ] Power on the laser machine.
+- [ ] Turn on the **[Water Cooler](#water-cooler)** (The laser will not fire if this is off).
+- [ ] Turn on the **[Exhaust Fan](#exhaust-power)**.
 
-# Z-Height Adjustment
-Z-Height can be adjusted in two ways, manually or with the Auto Focus. The Auto Focus can have issues with lighter materials, or if you have the honeycomb support installed, you will want to use the manual approach in those situations.
-Before starting any of the focus operations, make sure the material is placed on the bed and the nozzle is positioned over the material
-## Auto Focus
-- from the control panel menu
--- select _Auto Focus_, using the up/down arrows and the enter button
-- press Esc if you need to stop the operation
-## Manual Focus
-- from the control panel menu
--- select the _Z move_, using the up/down arrows from the control panel. 
--- use the left/right arrows to move the bed up and down
--- Adjust the height until the height gauge is at the proper height
+### 2. Focus & Alignment
+- [ ] Position the laser nozzle over your material.
+- [ ] Perform **[Z-Height Adjustment](#z-height-adjustment)** (Manual or Auto).
+- [ ] Press **ORIGIN** on the control panel to set your starting point.
 
-# Maintenance Schedule
+### 3. Software Setup (LightBurn)
+- [ ] Connect the USB cable from the laser to the laptop.
+- [ ] Open LightBurn and load your project file.
+- [ ] **Material Library:** - Use library: `LightBurn Libraries Updates jan92024`.
+    - Select your material (e.g., 1/8" MDF or 1/4" Acrylic).
+    - Click **Assign to Selection**.
+- [ ] **Frame:** Click the **Frame** button in LightBurn to ensure the laser path stays on the material.
 
-Regular maintenance procedures include:
-- Daily cleaning of the cutting bed
-- Weekly cleaning of the laser optics
-- Monthly calibration checks
-- Quarterly deep cleaning procedures
-- Annual comprehensive maintenance by qualified personnel
+### 4. The Cut
+- [ ] Ensure the laser hood is closed.
+- [ ] Click **Start** in LightBurn.
+- [ ] **Stay with the machine** until the job is complete.
 
-# Emergency Procedures
+---
 
-In case of emergency:
-- Immediately shut down the machine
-- Ensure all users are clear of the machine
-- Contact a mentor for assistance
-- Document the incident for future reference
+## 🛑 Shutdown Procedure
+- [ ] Wait for the exhaust fan to clear any remaining smoke (approx. 30 seconds).
+- [ ] Open the hood and remove your parts and scrap material.
+- [ ] **Clean the bed:** Remove small scraps that may have fallen through the honeycomb.
+- [ ] Power off the Laser, Water Cooler, and Exhaust Fan.
+- [ ] Disconnect the USB cable and close the laptop.
 
-# Materials Library
-LightBurn supports multiple materials library files, make sure the proper library file is selected for the Boss Laser. The current Library file used is named "LightBurn Libraries Updates jan92024"
+---
 
-Recommended _Materials Library_ selections for commonly found lab materials
-- for 1/8" MDF 
--- Cut select Hardie Board - 1/8 in - double cut clean
-- Acrylic 1/4
--- Cut select Acrylic - 1/4 in - 2 passes 
+## 🎮 Control Panel Operation
 
-# Common Troubleshooting
+| Button | Action |
+| :--- | :--- |
+| **Z/U** | Enter the control panel menu. |
+| **Arrows** | Navigate menus; Left/Right changes settings for selected items. |
+| **ESC** | Exit current menu or cancel operation. |
+| **ENTER** | Confirm settings or select options. |
+| **START/PAUSE** | Begin or halt the cutting process. |
+| **ORIGIN** | Set the starting point for the operation. |
+| **FRAME** | Trace the cutting boundaries to check fit. |
 
-## Common issues users encounter with the Boss laser include:
-- Inaccurate cuts due to improper Z-height adjustment
-- Burn marks or charring on cut materials
-- Error messages on the control panel
-- Laser head not moving properly
-- Uneven cutting edges
-- If flames are coming off the workpiece, make sure the air assist is open all the way
+---
 
-## For Z-height adjustment problems:
-- The autofocus feature can be problematic on softer materials (cardboard) and the z height gauge should be used instead
-- Always use the control panel method for precise Z-height adjustment
-- If the Z height only goes down, check for a [red light behind the nozzle](#z-probe-sensor-light), tap or move the nozzle until the light disappears, then readjust the Z-height using the control panel
-- Use the ORIGIN button to reset the laser head position if needed
+## 📏 Z-Height Adjustment
+Z-Height must be set for every different material thickness. 
 
-## For other common problems:
-- Check that the material is properly secured on the cutting bed
-- Verify that the laser power and speed settings are appropriate for the material
-- Ensure the laser lens is clean and free of debris
-- If issues persist, contact a mentor for assistance
+### Auto Focus
+*Recommended for solid, heavy materials.*
+- From the control panel menu, select **Auto Focus** using the arrows and press **Enter**.
+- Press **Esc** if you need to emergency stop the bed movement.
 
+### Manual Focus
+*Required for light materials (cardboard) or when using the honeycomb bed.*
+- From the control panel menu, select **Z Move**.
+- Use the **Left/Right arrows** to move the bed up and down.
+- Adjust until the physical **height gauge** sits at the
 
-# Images
+---
+
+# Reference Images
 ## Laser Controls
 ![3slUWU7fSr](https://github.com/user-attachments/assets/0af5ee82-fe11-47e3-9c8f-b7cfaedbf15b)
 
