@@ -26,8 +26,6 @@ The most basic operation with the Boss laser is to perform a simple test cut on 
 - Click Start to start the operation
 - If at any time you have an major issue, use the Emergency stop to stop the laser and all of the motors
 
-
-
 # Control Panel Operation
 
 The Boss laser control panel has specific buttons for operation:
@@ -92,7 +90,7 @@ Recommended _Materials Library_ selections for commonly found lab materials
 ## For Z-height adjustment problems:
 - The autofocus feature can be problematic on softer materials (cardboard) and the z height gauge should be used instead
 - Always use the control panel method for precise Z-height adjustment
-- If the Z height only goes down, check for a red light behind the nozzle, tap or move the nozzle until the light disappears, then readjust the Z-height using the control panel
+- If the Z height only goes down, check for a [red light behind the nozzle](#z-probe-sensor-light), tap or move the nozzle until the light disappears, then readjust the Z-height using the control panel
 - Use the ORIGIN button to reset the laser head position if needed
 
 ## For other common problems:
