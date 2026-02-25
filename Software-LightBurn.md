@@ -4,7 +4,7 @@ This guide covers the universal steps for preparing files and operating lasers u
 
 
 
-## 1. Connecting to a Laser
+## Connecting to a Laser
 1. Connect the USB cable from the laptop to the specific laser machine you are using.
 2. Open **LightBurn**.
 3. In the **Laser** window (bottom right), check the status:
@@ -14,14 +14,14 @@ This guide covers the universal steps for preparing files and operating lasers u
 
 ---
 
-## 2. Importing and Scaling
+## Importing and Scaling
 * **Importing:** Use `File > Import` to bring in your design (`.svg`, `.dxf`, `.ai`, `.pdf`).
 * **Units:** Toggle between **mm** and **Inches** in the top toolbar. 
 * **Placement:** Move your design within the grid. The **Green Dot** on your design indicates the "Job Origin."
 
 ---
 
-## 3. Materials Library
+## Materials Library
 Using a library ensures consistent results and prevents damage to the equipment.
 
 1. Open the **Library** tab.
@@ -34,7 +34,7 @@ Using a library ensures consistent results and prevents damage to the equipment.
 
 ---
 
-## 4. Layers and Settings (Cuts / Layers)
+## Layers and Settings (Cuts / Layers)
 Each color in your design represents a different "Layer" with its own instructions.
 
 
@@ -46,7 +46,7 @@ Each color in your design represents a different "Layer" with its own instructio
 
 ---
 
-## 5. Job Setup & Execution
+## Job Setup & Execution
 Before firing the laser, verify your positioning logic in the **Laser** tab:
 
 1. **Start From:** * **User Origin:** Starts based on where you manually set the head on the machine.
