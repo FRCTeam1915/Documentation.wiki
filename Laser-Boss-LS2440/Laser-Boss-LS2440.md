@@ -94,7 +94,7 @@ Z-Height must be set for every different material thickness.
 ## Z-height adjustment problems:
 - The autofocus feature can be problematic on softer materials (cardboard) and the z height gauge should be used instead
 - Always use the control panel method for precise Z-height adjustment
-- If the Z height only goes down, check for a [red light](#z_probe_sensor_light) behind the nozzle, tap or move the nozzle until the light disappears, then readjust the Z-height using the control panel
+- If the Z height only goes down, check for a [red light](#z-probe-sensor-light) behind the nozzle, tap or move the nozzle until the light disappears, then readjust the Z-height using the control panel
 - Use the ORIGIN button to reset the laser head position if needed
 ## Laser hitting Nozzle causing poor or inconsistent cuts
 The laser beam can hit the inside of the nozzle reducing the amount of laser energy that hits the material. Make sure the red dot laser is as a clear red dot, with minimal scatter.
