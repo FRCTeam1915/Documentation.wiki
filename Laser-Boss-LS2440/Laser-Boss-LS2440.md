@@ -86,20 +86,19 @@ Z-Height must be set for every different material thickness.
 - Adjust until the physical **height gauge** sits at the material and the top ledge of the laser nozzle
 
 ---
-## Common Troubleshooting
-### Common issues users encounter with the Boss laser include:
-- Inaccurate cuts due to improper Z-height adjustment
+# Common Troubleshooting
+## Common issues users encounter with the Boss laser include:
+- Inaccurate cuts due to improper Z-height adjustment, make sure you set the Z height each time you change the material
 - Burn marks or charring on cut materials
-- Error messages on the control panel
-- Laser head not moving properly
-- Uneven cutting edges
 - If flames are coming off the workpiece, make sure the air assist is open all the way
-### Z-height adjustment problems:
+## Z-height adjustment problems:
 - The autofocus feature can be problematic on softer materials (cardboard) and the z height gauge should be used instead
 - Always use the control panel method for precise Z-height adjustment
-- If the Z height only goes down, check for a red light behind the nozzle, tap or move the nozzle until the light disappears, then readjust the Z-height using the control panel
+- If the Z height only goes down, check for a [red light](#z_probe_sensor_light) behind the nozzle, tap or move the nozzle until the light disappears, then readjust the Z-height using the control panel
 - Use the ORIGIN button to reset the laser head position if needed
-### For other common problems:
+## Laser hitting Nozzle causing poor or inconsistent cuts
+The laser beam can hit the inside of the nozzle reducing the amount of laser energy that hits the material. Make sure the red dot laser is as a clear red dot, with minimal scatter.
+## For other common problems:
 - Check that the material is properly secured on the cutting bed
 - Verify that the laser power and speed settings are appropriate for the material
 - Ensure the laser lens is clean and free of debris
