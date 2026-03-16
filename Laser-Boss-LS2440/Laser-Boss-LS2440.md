@@ -90,7 +90,7 @@ Z-Height must be set for every different material thickness.
 ## Common issues users encounter with the Boss laser include:
 - Inaccurate cuts due to improper Z-height adjustment, make sure you set the Z height each time you change the material
 - Burn marks or charring on cut materials
-- If flames are coming off the workpiece, make sure the air assist is open all the way
+- If flames are coming off the workpiece, make sure the air assist is open all the way. Also make sure the air assist is enabled for the material in LightBurn.
 ## Z-height adjustment problems:
 - The autofocus feature can be problematic on softer materials (cardboard) and the z height gauge should be used instead
 - Always use the control panel method for precise Z-height adjustment
