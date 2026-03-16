@@ -30,7 +30,7 @@ The **Boss LS2440** is a 150W CO2 laser used for prototyping and building robot 
 
 ### 2. Focus & Alignment
 - [ ] Position the laser nozzle over your material.
-- [ ] Perform **[Z-Height Adjustment](#z-height-adjustment)** (Manual or Auto).
+- [ ] Perform **[Z-Height Adjustment](#-z-height-adjustment)** (Manual or Auto).
 - [ ] Press **ORIGIN** on the control panel to set your starting point.
 
 ### 3. Software Setup (LightBurn)
