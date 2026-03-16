@@ -26,7 +26,7 @@ The **Boss LS2440** is a 150W CO2 laser used for prototyping and building robot 
 - [ ] Load your material onto the cutting bed.
 - [ ] Power on the laser machine.
 - [ ] Turn on the **[Water Cooler](#water-cooler)** (The laser will not fire if this is off).
-- [ ] Turn on the **[Exhaust Fan](#exhaust-power)**.
+- [ ] Turn on the **[Exhaust Fan](#exhaust-power)** (The laser will run with this off, but smoke will build up and become a problem for the laser and the room).
 
 ### 2. Focus & Alignment
 - [ ] Position the laser nozzle over your material.
@@ -75,6 +75,7 @@ The **Boss LS2440** is a 150W CO2 laser used for prototyping and building robot 
 Z-Height must be set for every different material thickness. 
 
 ### Auto Focus
+⚠ THE NOZZLE MUST MOVE FREELY UP AND DOWN BEFORE USING AUTO FOCUS.
 *Recommended for solid, heavy materials.*
 - From the control panel menu, select **Auto Focus** using the arrows and press **Enter**.
 - Press **Esc** if you need to emergency stop the bed movement.
@@ -84,6 +85,38 @@ Z-Height must be set for every different material thickness.
 - From the control panel menu, select **Z Move**.
 - Use the **Left/Right arrows** to move the bed up and down.
 - Adjust until the physical **height gauge** sits at the material and the top ledge of the laser nozzle
+
+---
+## Loading large material
+- If the material is too small for the slats, place the mesh bed (located to the left of the laser) on top of the cutting bed.
+- If the material is too large to fit:
+-- Open the back and side panels using the center latch.
+-- Keep the latch closed while the door is open so the material can lay flat.
+-- Remove the front panel by pulling the latches located inside the hollow bar on either side.
+
+---
+# Materials
+## Acceptable Materials
+- Wood
+- Acrylic
+- Cardboard
+- Paperboard
+- Corrugated Plastic
+- MDF
+- HDF
+- Magnetic Sheets
+- Nylon
+- PE /PET
+
+## Banned Materials (These materials either wont cut or will produce toxic fumes)
+- PVC (Polyvinyl Chloride) and Vinyl: Release toxic chlorine gas and hydrochloric acid fumes when heated, which can corrode laser optics and endanger operators. 
+- ABS (Acrylonitrile Butadiene Styrene): Melts and burns, releasing cyanide gas, a highly toxic substance, and creates a sticky, difficult-to-clean residue. 
+- Polycarbonate: Highly flammable and can release hazardous fumes; thick sheets are especially dangerous and may cause fires. 
+- Fiberglass: Contains resins that emit toxic fumes (e.g., formaldehyde, acrolein) and releases fine glass particles when cut. 
+- Carbon Fiber: Produces hazardous fumes (including cyanide) due to epoxy resins and can cause delamination and damage optics. 
+- Foam and Styrofoam: Highly flammable and release toxic gases like styrene and hydrogen bromide when heated.  
+- PTFE (Teflon): Releases fluorine-based toxic fumes when cut. 
+- Halogens and Halogenated Compounds: Found in some plastics, fire retardants, and cleaning agents, they release harmful gases when heated.
 
 ---
 # Common Troubleshooting
